@@ -9,7 +9,7 @@
 GO := go
 GOFLAGS := 
 LDFLAGS := -s -w
-KERNEL_VERSION ?= 6.12.4
+KERNEL_VERSION ?= 6.12.119
 E2FSPROGS_VERSION ?= 1.47.1
 JOBS ?= $(shell nproc)
 BUILD_FLAGS := -trimpath -ldflags "$(LDFLAGS)"
